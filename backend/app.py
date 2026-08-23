@@ -9,10 +9,10 @@ CORS(app)
 
 # ---------------- DATABASE CONFIG ----------------
 db_config = {
-    "host": "database-2.czikmcw6s3qp.ap-south-1.rds.amazonaws.com",
+    "host": "database-1.czikmcw6s3qp.ap-south-1.rds.amazonaws.com",
     "user": "admin",
     "password": "1234567890",
-    "database": "database-2"
+    "database": "database-1"
 }
 
 def get_db_connection():
